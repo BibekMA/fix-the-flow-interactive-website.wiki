@@ -9,7 +9,11 @@ Ik wil twee dingen testen namelijk, de hamburger-menu die uitklapt en ook de zoe
 - Zoekbalk
 - Hamburger Menu
 
-#### scenario's
+#### De hallen website 
+
+De hallen website is een site dat is gemaakt voor de bewoners van Amsterdam-West, of naburig. Op de website kun je initiatieven plaatsen/zoeken. Met initiatieven kun je denken aan bijvoorbeeld: kleine toernooitjes, danslessen of marktjes. Als gebruiken kun je ervoor kiezen om zelf aan te melden voor een initiatief of zelf een initiatief plaatsen.
+
+#### Mijn scenario's 
 
 ##### Zoekbalk
 
