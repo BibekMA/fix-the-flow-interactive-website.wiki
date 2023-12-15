@@ -29,4 +29,6 @@ Op de hallen website op je telefoon en wilt snel wat doen, bijvoorbeeld initiati
 
 De zoekbalk stond uitgeklapt dus voor volgende keer zorg ervoor dat de zoekbalk ingeklapt is, zodat het duidelijk is voor de tester waar die op moet klikken, en weet wat de interactie is.
 
+### Feedback Nazneen 
 
+Nazneen vondt de scenario niet duidelijk genoeg, ze dacht namelijk dat de zoekbalk zou worden gebruik om de pagina Initiatieven te vinden, alleen is de zoekbalk gemaakt voor op de pagina zelf, om andere initiatieven te zoeken. Ik moet dus de scenario iets beter schrijven zodat het duidelijk is dat de zoekbalk wordt gebruikt voor het zoeken van initiatieven en niet om naar de pagina van initiatieven toe te komen
