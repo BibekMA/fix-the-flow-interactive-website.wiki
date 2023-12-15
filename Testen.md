@@ -17,11 +17,11 @@ De hallen website is een site dat is gemaakt voor de bewoners van Amsterdam-West
 
 ##### Zoekbalk
 
-Je bent op de hallen website, en je bent op zoek naar een initiatief. Om die initiatief te vinden wil je gebruik maken van een zoekbalk. Met behulp van de zoekbalk kun je een initiatief vinden naar keuze. 
+Je bent op de hallen website, en je bent op zoek naar een initiatief. Om die initiatief te vinden wil je gebruik maken van een zoekbalk. Met behulp van de zoekbalk kun je een initiatief vinden naar keuze.
 
 ##### Hamburger menu
 
-Je bent op de hallen website op je telefoon en wilt snel wat doen, bijvoorbeeld initiatieven checken, meer weten over de hallen of overige informatie vinden. Gevolg is dat je op de hamburger menu inklikt, en er en menu tevoorschijn komt met linkjes erin. De linkjes verwijzen je naar de plek waar je naartoe wilt gaan, bijvoorbeeld: over ons en adres etc.
+Op de hallen website op je telefoon en wilt snel wat doen, bijvoorbeeld initiatieven checken, meer weten over de hallen of overige informatie vinden. Gevolg is dat je op de hamburger menu inklikt, en er en menu tevoorschijn komt met linkjes erin. De linkjes verwijzen je naar de plek waar je naartoe wilt gaan, bijvoorbeeld: over ons en adres etc. 
 
 
 
