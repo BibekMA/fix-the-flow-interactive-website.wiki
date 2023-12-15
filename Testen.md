@@ -25,4 +25,8 @@ Op de hallen website op je telefoon en wilt snel wat doen, bijvoorbeeld initiati
 
 
 
+##### Feedback Lesley
+
+De zoekbalk stond uitgeklapt dus voor volgende keer zorg ervoor dat de zoekbalk ingeklapt is, zodat het duidelijk is voor de tester waar die op moet klikken, en weet wat de interactie is.
+
 
