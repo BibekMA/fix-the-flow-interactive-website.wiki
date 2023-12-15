@@ -1,6 +1,4 @@
 
-
-
 ```
 <script>
         let icon = document.querySelector(".icon");
@@ -13,3 +11,7 @@
     </section>
 
 ```
+
+<img width="103" alt="Scherm­afbeelding 2023-12-15 om 09 34 19" src="https://github.com/BibekMA/fix-the-flow-interactive-website/assets/144009662/aa940203-bf07-4a4d-ac39-bb8e1d923c02">
+
+<img width="864" alt="Scherm­afbeelding 2023-01-24 om 12 50 12" src="https://github.com/BibekMA/fix-the-flow-interactive-website/assets/144009662/f2e39071-374e-4073-a2a4-68350cc37258">
