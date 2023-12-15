@@ -9,7 +9,7 @@ Ik wil twee dingen testen namelijk, de hamburger-menu die uitklapt en ook de zoe
 - Zoekbalk
 - Hamburger Menu
 
-#### scenario 
+#### scenario's
 
 ##### Zoekbalk
 
