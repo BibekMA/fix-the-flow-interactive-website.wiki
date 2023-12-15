@@ -17,7 +17,7 @@ De hallen website is een site dat is gemaakt voor de bewoners van Amsterdam-West
 
 ##### Zoekbalk
 
-Je bent op de hallen website, en je bent op zoek naar een initiatief. Om die initiatief te vinden wil je gebruik maken van een zoekbalk. Met behulp van de zoekbalk kun je een initiatief vinden naar keuze.
+Je bent als bewoner van Amsterdam west op de hallen website, en je bent op zoek naar een initiatief. Om die initiatief te vinden wil je gebruik maken van een zoekbalk omdat je geen zin hebt om alles handmatig te doen. Met behulp van de zoekbalk kun je een initiatief vinden naar keuze.
 
 ##### Hamburger menu
 
