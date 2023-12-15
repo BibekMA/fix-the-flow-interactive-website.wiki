@@ -1,6 +1,6 @@
 ### Test plan
 
-Vandaag gaan we voor het eerst een user test doen. Dit doen we samen met de tweede jaars
+Vandaag gaan we voor het eerst een user test doen. Dit doen we samen met de tweede jaars. We beginnen met het schrijven van wat we willen testen, en maken we daar scenario's voor. Als laatste laten we het daadwerkelijk testen. 
 
 #### wat ga ik testen
 
