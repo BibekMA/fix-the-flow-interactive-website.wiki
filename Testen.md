@@ -1,1 +1,23 @@
----
+### Test plan
+
+Vandaag gaan we voor het eerst een user test doen. Dit doen we samen met de tweede jaars
+
+#### wat ga ik testen
+
+Ik wil twee dingen testen namelijk, de hamburger-menu die uitklapt en ook de zoekbalk. Ze zijn beide nog niet af maar er staat een goede basis in. 
+
+- Zoekbalk
+- Hamburger Menu
+
+#### scenario 
+
+- Zoekbalk
+Je bent op de hallen website, en je bent op zoek naar een initiatief. Om die initiatief te vinden wil je gebruik maken van een zoekbalk. Met behulp van de zoekbalk kun je een initiatief vinden naar keuze. 
+
+- Hamburger menu
+
+Je bent op de hallen website op je telefoon en wilt snel wat doen, bijvoorbeeld initiatieven checken, meer weten over de hallen of overige informatie vinden. Gevolg is dat je op de hamburger menu inklikt, en er en menu tevoorschijn komt met linkjes erin. De linkjes verwijzen je naar de plek waar je naartoe wilt gaan, bijvoorbeeld: over ons en adres etc.
+
+
+
+
