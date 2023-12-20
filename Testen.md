@@ -32,3 +32,15 @@ De zoekbalk stond uitgeklapt dus voor volgende keer zorg ervoor dat de zoekbalk 
 ### Feedback Nazneen 
 
 Nazneen vondt de scenario niet duidelijk genoeg, ze dacht namelijk dat de zoekbalk zou worden gebruik om de pagina Initiatieven te vinden, alleen is de zoekbalk gemaakt voor op de pagina zelf, om andere initiatieven te zoeken. Ik moet dus de scenario iets beter schrijven zodat het duidelijk is dat de zoekbalk wordt gebruikt voor het zoeken van initiatieven en niet om naar de pagina van initiatieven toe te komen
+
+## Zero-state 
+
+### Wat is Zero-state? 
+
+Met de zero state opdracht wordt er naar je pagina gekeken als er nog niks is gebeurd. Tijdens het kijken naar de website stel jezelf een aantal vragen om te kijken of alles duidelijk is. Je vraag bijvoorbeeld, wat is er?, waar kan je naartoe? en waar ben. Als de vragen duidelijk beantwoord zijn dan is het een goede duidelijk site. 
+
+### uitslag zero state
+
+
+
+
