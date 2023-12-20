@@ -41,6 +41,9 @@ Met de zero state opdracht wordt er naar je pagina gekeken als er nog niks is ge
 
 ### uitslag zero state
 
+Ik heb de opdracht samen met Rukiya gedaan, we hebben bij elkaar issues ingeschoten met de vragen die we stelden tijdens het kijken naar elkaars website. 
+
+
 
 
 
