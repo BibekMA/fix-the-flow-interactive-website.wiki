@@ -8,10 +8,10 @@
 
 # Chechkpoints 
 
-1.1.3 User Test 
-1.4.2 Deeltaak wireflow
-1.4.3 Deeltaak UI events
-1.5.2 Aanpak leren nieuwe technieken JS
-1.1.2 Check slides, gaat over conventies en principes
-1.3.2 Check slides, gaat over eindproduct 
+1.1.3 User Test <br>
+1.4.2 Deeltaak wireflow <br>
+1.4.3 Deeltaak UI events <br>
+1.5.2 Aanpak leren nieuwe technieken JS <br>
+1.1.2 Check slides, gaat over conventies en principes <br>
+1.3.2 Check slides, gaat over eindproduct <br>
 
