@@ -7,3 +7,8 @@ Hier staat mijn eerste versie van de wireflow. Ik liet hem zien aan een twee jaa
 # Wire-flow finale schets
 
 ![Wireflow finale](https://github.com/BibekMA/fix-the-flow-wireflow/assets/144009662/ca8323ed-9172-4497-ba61-4857646f6f9f)
+
+
+#feedback 
+
+#feedforward
